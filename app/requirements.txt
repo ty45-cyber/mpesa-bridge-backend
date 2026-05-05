@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiomysql
+pydantic
+pydantic-settings
+pydantic[email]
+python-jose[cryptography]
+bcrypt
+httpx
+python-multipart
